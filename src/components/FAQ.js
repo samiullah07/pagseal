@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Award, ChevronDown, ChevronUp, Sparkles, Shield, Users, Target, Star } from 'lucide-react';
+import { Award, ChevronDown, ChevronUp, Sparkles, Shield, Target, Star } from 'lucide-react';
 
 const FAQ = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -26,38 +26,33 @@ const FAQ = () => {
 
   const faqs = [
     {
-      question: "What is the PAG Seal?",
-      answer: "A first-of-its-kind independent trust mark for AI applications, informed by U.S. privacy law and AI governance principles. The PAG Seal provides recognition for organizations that show evidence of adopting privacy protections and governance best practices.",
+      question: "What is Pagseal?",
+      answer: "Pagseal™ is an independent trust mark for AI applications, informed by U.S. privacy law and AI governance principles. It recognizes organizations that show evidence of adopting privacy protections and governance best practices.",
       icon: Shield
     },
     {
-      question: "What is Pilot Certification?",
-      answer: "Pilot Certification is an early recognition program that allows organizations to participate in the first phase of the PAG Seal initiative. It highlights AI applications that engage with privacy and governance best practices.",
+      question: "What is Pilot Recognition?",
+      answer: "Pilot Recognition is the early phase of the Pagseal program. Participating organizations get their AI applications reviewed against the Pagseal framework and receive recognition and guidance as the program develops.",
       icon: Target
     },
     {
-      question: "What expertise does PAG Seal have?",
-      answer: "PAG Seal is led by its founder, a GRC and Privacy Engineer and Doctoral Candidate in AI and ML, holding FIP, CIPM, and CIPP/US trust marks with expertise in cybersecurity, privacy law, and artificial intelligence.",
-      icon: Users
-    },
-    {
-      question: "What are the benefits of the PAG Seal?",
-      answer: "The PAG Seal provides organizations with a visible mark of recognition for responsible AI. It helps build trust with stakeholders, demonstrates alignment with privacy and governance best practices, and positions organizations as early leaders in AI accountability.",
+      question: "What are the benefits of Pagseal?",
+      answer: "A visible signal of responsible AI practices that you can show customers, investors and partners. It can also help answer the AI governance questions that come up in vendor reviews.",
       icon: Award
     },
     {
-      question: "How does the certification process work?",
-      answer: "The PAG Seal uses its first-of-its-kind review framework to evaluate how AI applications are designed and governed. The process highlights privacy, governance, and accountability practices, resulting in recognition for responsible approaches.",
-      icon: Star
-    },
-    {
-      question: "How is PAG Seal different from other trust marks?",
-      answer: "Unlike traditional trust marks, the PAG Seal is a first-of-its-kind trust mark focused on recognition. It highlights evidence of responsible governance and privacy practices without requiring lengthy audits.",
+      question: "How is Pagseal different from other trust marks?",
+      answer: "It offers a faster, more affordable review than full audits such as ISO 42001, focused on privacy and AI governance practices.",
       icon: Sparkles
     },
     {
-      question: "What standards does PAG Seal follow?",
-      answer: "The PAG Seal framework is informed by U.S. privacy law, AI governance principles, and emerging best practices. It is designed to evolve alongside advancements in AI accountability while maintaining independence as a recognition framework.",
+      question: "What standards does Pagseal follow?",
+      answer: "The Pagseal framework draws on the NIST AI Risk Management Framework, ISO/IEC 42001 principles and U.S. federal and state privacy laws.",
+      icon: Star
+    },
+    {
+      question: "Does Pagseal guarantee legal compliance?",
+      answer: "No. Pagseal recognition reflects an independent review at a point in time. It is not legal advice, a guarantee of compliance or an endorsement by any government agency.",
       icon: Shield
     }
   ];
@@ -76,7 +71,7 @@ const FAQ = () => {
             Frequently Asked Questions
           </div>
           <h2 className="text-4xl font-bold text-gray-900 mb-6">
-            Common Questions About PAG Seal
+            Common Questions About Pagseal
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             Get answers to the most frequently asked questions about our recognition program and framework.
@@ -161,14 +156,14 @@ const FAQ = () => {
               Be part of the first wave of trusted AI
             </h3>
             <p className="text-gray-600 mb-6 max-w-2xl mx-auto leading-relaxed">
-              With the first-of-its-kind PAG Seal, organizations can gain recognition for responsible AI practices that resonate with stakeholders. Start your journey toward visible trust today.
+              With Pagseal, organizations can gain recognition for responsible AI practices that resonate with stakeholders. Start your journey toward visible trust today.
             </p>
             <motion.button
               className="bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-500 hover:to-cyan-500 text-white font-semibold py-3 px-8 rounded-lg transition-all duration-300 transform hover:scale-105 shadow-lg border border-blue-500/20 hover:shadow-blue-500/25"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
             >
-              Apply For Pilot Certification
+              Apply For Recognition Program
             </motion.button>
           </div>
         </motion.div>

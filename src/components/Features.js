@@ -16,7 +16,7 @@ const Features = () => {
       icon: Shield,
       title: "Our Mission",
       description:
-        "The Pagseal is a first-of-its-kind trust mark, informed by U.S. privacy law and AI governance principles. Our mission is to recognize AI applications that show evidence of adopting privacy protections and governance best practices.",
+        "The Pagseal is an independent trust mark, informed by U.S. privacy law and AI governance principles. Our mission is to recognize AI applications that show evidence of adopting privacy protections and governance best practices.",
       items: [
         "Independent trust mark for AI applications",
         "Informed by U.S. privacy law",
@@ -44,9 +44,9 @@ const Features = () => {
     },
     {
       icon: Award,
-      title: "Pilot Certification",
+      title: "Recognition Program",
       description:
-        "The Pilot Certification program offers organizations an early opportunity to show evidence that their AI applications are engaging with privacy and governance best practices.",
+        "The Recognition Program offers organizations an early opportunity to show evidence that their AI applications are engaging with privacy and governance best practices.",
       items: [
         "Early opportunity for recognition",
         "Assessment of privacy readiness",
@@ -67,7 +67,7 @@ const Features = () => {
         "Assessment of AI application design",
         "Review of governance practices",
         "Recognition of deployment approach",
-        "Practical alternative to traditional audits",
+        "A practical complement to traditional audits",
         "Streamlined review approach",
       ],
       color: "from-indigo-500 to-purple-500",
@@ -76,7 +76,7 @@ const Features = () => {
       icon: CheckCircle,
       title: "Seal Recognition",
       description:
-        "The Pagseal offers organizations a first-of-its-kind mark of recognition, highlighting their commitment to privacy and AI governance best practices. It serves as a visible sign of accountability that resonates with regulators, investors, and customers.",
+        "The Pagseal offers organizations a visible mark of recognition, highlighting their commitment to privacy and AI governance best practices. It serves as a visible sign of accountability that resonates with regulators, investors, and customers.",
       items: [
         "Visible recognition of responsible AI practices",
         "Demonstration of governance readiness",
@@ -90,7 +90,7 @@ const Features = () => {
       icon: Users,
       title: "Our Team",
       description:
-        "Pagseal is led by its founder, a GRC and Privacy Engineer and Doctoral Candidate in AI and ML, holding FIP, CIPM, and CIPP/US certifications with expertise in cybersecurity, privacy law, and artificial intelligence.",
+        "Pagseal is led by its founder, an AI and Compliance leader who holds a Doctorate in Artificial Intelligence and Machine Learning, holding multiple privacy certifications such as the CIPP/US, CIPM, FIP and security certifications such as the CISSP.",
       items: [
         "Leadership in GRC and privacy engineering",
         "Expertise in cybersecurity, U.S. privacy laws and regulations",
@@ -128,7 +128,7 @@ const Features = () => {
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Comprehensive framework for demonstrating AI trustworthiness and
-            compliance with privacy standards.
+            alignment with privacy standards.
           </p>
         </motion.div>
 

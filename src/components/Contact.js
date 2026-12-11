@@ -113,10 +113,10 @@ const Contact = () => {
               Get Started
             </div>
             <h2 className="text-4xl font-bold text-gray-900 mb-6">
-              Apply For Pilot Certification
+              Apply For Recognition Program
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
-              The PAG Seal is pioneering recognition for AI applications that highlight privacy and governance best practices. Contact us to secure your place among the first recognized.
+              Pagseal is pioneering recognition for AI applications that highlight privacy and governance best practices. Contact us to secure your place among the first recognized.
             </p>
           </div>
 

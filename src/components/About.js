@@ -76,7 +76,7 @@ const About = () => {
             Independent Trust Mark for AI
           </h2>
           <p className="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
-            The PAG Seal is an independent trust mark, grounded in U.S. privacy
+            Pagseal is an independent trust mark, grounded in U.S. privacy
             law and AI governance best practices, recognizing AI applications
             that demonstrate essential privacy protections and governance
             assurance.
@@ -125,13 +125,13 @@ const About = () => {
                 Our Expertise
               </h3>
               <p className="text-gray-700 leading-relaxed">
-                At PAG Seal, we specialize in privacy and AI governance. Our
+                At Pagseal, we specialize in privacy and AI governance. Our
                 framework supports organizations in demonstrating that their AI
                 applications are built with trust, accountability, and
                 transparency. By establishing privacy and governance baselines
                 drawn from leading laws, regulations, and best-practice
                 frameworks, we provide a clear and structured path toward
-                earning the PAG Seal.
+                earning Pagseal.
               </p>
             </div>
           </div>
@@ -151,10 +151,11 @@ const About = () => {
                 Our Team
               </h3>
               <p className="text-gray-700 leading-relaxed">
-                PAG Seal is led by its founder, a GRC and Privacy Engineer and
-                Doctoral Candidate in AI and ML, holding FIP, CIPM, and CIPP/US
-                certifications with expertise in cybersecurity, privacy law, and
-                artificial intelligence.
+                Pagseal is led by its founder, an AI and Compliance leader who
+                holds a Doctorate in Artificial Intelligence and Machine
+                Learning, holding multiple privacy certifications such as the
+                CIPP/US, CIPM, FIP and security certifications such as the
+                CISSP.
               </p>
             </div>
 
@@ -168,16 +169,16 @@ const About = () => {
             >
               <h3 className="text-2xl font-bold text-gray-900 mb-4 flex items-center">
                 <Shield className="w-6 h-6 text-blue-500 mr-3" />
-                Pilot Certification
+                Recognition Program
               </h3>
               <p className="text-gray-700 leading-relaxed mb-4">
-                Pilot Certification gives organizations an early opportunity to
-                demonstrate that their AI applications meet privacy and
+                The Recognition Program gives organizations an early opportunity
+                to demonstrate that their AI applications meet privacy and
                 governance readiness standards.
               </p>
               <p className="text-gray-700 leading-relaxed">
                 It delivers recognition today while positioning them to
-                seamlessly transition into the PAG Seal, giving early adopters a
+                seamlessly transition into Pagseal, giving early adopters a
                 visible edge with regulators, investors, and customers.
               </p>
             </div>
@@ -241,13 +242,13 @@ const About = () => {
           style={{ transitionDelay: "1200ms" }}
         >
           <h3 className="text-3xl md:text-4xl font-bold mb-4">
-            Ready to Earn Your PAG Seal?
+            Ready to Earn Your Pagseal?
           </h3>
           <p className="text-xl mb-8 text-gray-300">
             Join organizations that are leading the way in trustworthy AI
           </p>
           <button className="bg-white text-gray-900 font-semibold py-4 px-8 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-lg border border-gray-200 hover:shadow-gray-200/25">
-            Apply For Pilot Certification
+            Apply For Recognition Program
           </button>
         </div>
       </div>

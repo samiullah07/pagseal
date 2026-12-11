@@ -136,7 +136,7 @@ const Hero = () => {
           transition={{ duration: 0.6 }}
         >
           <Star className="w-4 h-4 mr-2" />
-          First-of-its-kind Trust Mark
+          Independent AI Trust Mark
         </motion.div>
 
         {/* Main Headline */}
@@ -147,7 +147,7 @@ const Hero = () => {
           transition={{ duration: 0.8, delay: 0.2 }}
         >
           <span className="bg-gradient-to-r from-blue-600 via-cyan-600 to-blue-800 bg-clip-text text-transparent">
-            The First Privacy & AI Governance (PAG) Seal
+            The Privacy & AI Governance Seal (Pagseal)
           </span>
         </motion.h1>
 
@@ -173,7 +173,7 @@ const Hero = () => {
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
-            Apply for Pilot Certification (Recognition Program)
+            Apply for Recognition Program
             <ArrowRight className="w-5 h-5" />
           </motion.button>
           <motion.button

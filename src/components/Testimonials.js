@@ -35,12 +35,12 @@ const Testimonials = () => {
       color: "from-cyan-500 to-blue-600"
     },
     {
-      text: "Pagseal is led by its founder, a GRC and Privacy Engineer and Doctoral Candidate in AI and ML, holding FIP, CIPM, and CIPP/US certifications with expertise in cybersecurity, privacy law, and artificial intelligence.",
+      text: "Pagseal is led by its founder, an AI and Compliance leader who holds a Doctorate in Artificial Intelligence and Machine Learning, holding multiple privacy certifications such as the CIPP/US, CIPM, FIP and security certifications such as the CISSP.",
       icon: Users,
       color: "from-blue-600 to-indigo-600"
     },
     {
-      text: "Pilot Certification gives organizations an early opportunity to show evidence that their AI applications are engaging with privacy and governance best practices. It delivers recognition that highlights accountability.",
+      text: "The Recognition Program gives organizations an early opportunity to show evidence that their AI applications are engaging with privacy and governance best practices. It delivers recognition that highlights accountability.",
       icon: CheckCircle,
       color: "from-indigo-500 to-purple-500"
     },
@@ -50,7 +50,7 @@ const Testimonials = () => {
       color: "from-purple-500 to-pink-500"
     },
     {
-      text: "The first of its kind Pagseal review framework for AI examines how organizations design their AI applications and apply governance practices. Unlike traditional, lengthy audits, this streamlined process provides recognition informed by governance best practices.",
+      text: "The Pagseal review framework for AI examines how organizations design their AI applications and apply governance practices. Unlike traditional, lengthy audits, this streamlined process provides recognition informed by governance best practices.",
       icon: Sparkles,
       color: "from-pink-500 to-rose-500"
     }
