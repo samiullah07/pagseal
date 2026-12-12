@@ -159,6 +159,9 @@ const Hero = () => {
           transition={{ duration: 0.8, delay: 0.4 }}
         >
           A pioneering independent trust mark for AI applications that show evidence of adopting privacy protections and governance best practices.
+          <span className="block mt-3 font-semibold text-blue-600">
+            Coming Soon
+          </span>
         </motion.p>
 
         {/* CTA Buttons */}
