@@ -247,7 +247,10 @@ const About = () => {
           <p className="text-xl mb-8 text-gray-300">
             Join organizations that are leading the way in trustworthy AI
           </p>
-          <button className="bg-white text-gray-900 font-semibold py-4 px-8 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-lg border border-gray-200 hover:shadow-gray-200/25">
+          <button
+            onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
+            className="bg-white text-gray-900 font-semibold py-4 px-8 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-lg border border-gray-200 hover:shadow-gray-200/25"
+          >
             Apply For Recognition Program
           </button>
         </div>

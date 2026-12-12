@@ -255,7 +255,14 @@ const Contact = () => {
                 <p className="text-gray-600 mb-4">
                   Join organizations that are leading the way in trustworthy AI governance and privacy protection.
                 </p>
-                <button className="bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-500 hover:to-cyan-500 text-white font-semibold py-2 px-6 rounded-lg transition-all duration-300 shadow-lg border border-blue-500/20 hover:shadow-blue-500/25 transform hover:scale-105">
+                <button
+                  onClick={() => {
+                    const nameInput = contactRef.current?.querySelector('input[name="name"]');
+                    contactRef.current?.scrollIntoView({ behavior: 'smooth' });
+                    nameInput?.focus({ preventScroll: true });
+                  }}
+                  className="bg-gradient-to-r from-blue-600 to-cyan-600 hover:from-blue-500 hover:to-cyan-500 text-white font-semibold py-2 px-6 rounded-lg transition-all duration-300 shadow-lg border border-blue-500/20 hover:shadow-blue-500/25 transform hover:scale-105"
+                >
                   Apply Now
                 </button>
               </div>
